@@ -1,5 +1,18 @@
-:host {
+/* :host {
  display: flex;
  justify-content: center;
  flex-wrap: wrap;
+} */
+.correct {
+  color: green;
+}
+
+.incorrect {
+  color: red;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.pending {
+  color: gray;
 }
